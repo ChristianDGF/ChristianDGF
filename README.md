@@ -11,7 +11,7 @@
 
 ---
 
-I'm a full-stack developer from Santiago de los Caballeros, Dominican Republic 🇩🇴, studying Computer Science Engineering at **PUCMM**.
+I'm a full-stack developer from Santiago de los Caballeros, Dominican Republic 🇩🇴, with a degree in Computer Science Engineering from **PUCMM** (class of 2026).
 
 Most of my work sits between the API and the database: **Spring Boot** and **Django** services, SQL schemas designed so an order can be followed from one company to the next, and the **Docker + CI/CD** setup that ships them. I like systems where you can answer *"what happened to this record, and when?"* without guessing.
 
@@ -68,7 +68,7 @@ Computer-vision system that detects whether workers in industrial areas are wear
 
 ## 🎓 Beyond code
 
-- **PR Officer** (formerly Treasurer), [Computer Science Engineering Student Committee](https://www.instagram.com/ciccpucmm/), PUCMM
+- **PR Officer & Treasurer** (2025–2027), [Computer Science Engineering Student Committee](https://www.instagram.com/ciccpucmm/), PUCMM
 - **Private programming tutor** since 2023: fundamentals, OOP and algorithms
 - **Staff**, [JConf Dominicana](https://www.instagram.com/jconfdominicana/), the Caribbean's Java conference
 - **Staff**, [BarCamp RD](https://www.instagram.com/barcamprd/), tech unconference in the Dominican Republic
