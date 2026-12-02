@@ -72,9 +72,3 @@ Computer-vision system that detects whether workers in industrial areas are wear
 - **Private programming tutor** since 2023: fundamentals, OOP and algorithms
 - **Staff**, [JConf Dominicana](https://www.instagram.com/jconfdominicana/), the Caribbean's Java conference
 - **Staff**, [BarCamp RD](https://www.instagram.com/barcamprd/), tech unconference in the Dominican Republic
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianDGF&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top languages" />
-</p>
